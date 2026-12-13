@@ -4,9 +4,9 @@ Contador de vida e ferramentas para partidas de **Magic: The Gathering** no Andr
 
 ## Baixar
 
-👉 **[Baixar o Nebula (APK mais recente)](https://github.com/adolfowolf/nebula-app/releases/latest/download/Nebula.apk)**
+👉 **[Baixar o Nebula (APK mais recente)](https://github.com/adolfowolf/nebula-app/raw/main/Nebula.apk)**
 
-Esse link sempre baixa a versão mais nova.
+Esse link sempre baixa a versão mais nova (atual: **1.9.0**).
 
 ## Como instalar
 
